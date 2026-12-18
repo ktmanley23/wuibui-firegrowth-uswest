@@ -1,0 +1,14 @@
+{
+  "args": {
+    "data": "data/COMPLETE_daily_fired_confounders_with_bui.zip",
+    "out": "results",
+    "bootstrap": 200,
+    "history": "data/fired_uswest_daily_with_bui.zip",
+    "permutations": 500,
+    "date_validation": true,
+    "threshold": 100,
+    "source_units": "ft2",
+    "legacy": false
+  },
+  "input_sha256": "70c716ff0051a0599c3393a6c16504dae56d3739910cffc358df8a8dbbc4ef63"
+}

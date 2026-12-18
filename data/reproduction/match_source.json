@@ -1,0 +1,6 @@
+{
+  "source_file": "fired_outputs_conus_2000-2025_s05_t11_daily.gpkg",
+  "event_geometry": "complete daily-polygon unions",
+  "eligible_vector_distance_agreement": 96853,
+  "strict_matches_full_archive": 96853
+}

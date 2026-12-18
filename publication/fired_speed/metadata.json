@@ -1,0 +1,16 @@
+{
+  "original_days": 25488,
+  "matched_days": 21904,
+  "matched_fires": 3158,
+  "mixed_fires": 2265,
+  "treated": 7161,
+  "controls": 14743,
+  "dose_cap_m2": 16859.263313664007,
+  "bootstrap": 200,
+  "matching": "reciprocal daily IoU >= .95, previous IoU >= .95, event IoU >= .75, bidirectional event overlap share >= .90",
+  "speed_definition": "Developmental FIRED maximum linear fire-front spread rate (km/day); supplied fire_speed used without additional normalization; units confirmed by user",
+  "source_file": "fired_outputs_conus_2000-2025_s05_t11_daily.gpkg",
+  "event_geometry": "complete daily-polygon unions",
+  "eligible_vector_distance_agreement": 96853,
+  "strict_matches_full_archive": 96853
+}

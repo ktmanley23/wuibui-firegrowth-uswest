@@ -1,0 +1,5 @@
+{
+  "event_csv": "data/reproduction/event_attributes.csv.gz",
+  "event_bui": "data/reproduction/event_centroids.gpkg",
+  "daily_bui": "data/reproduction/largest_daily_centroids.gpkg"
+}

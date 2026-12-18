@@ -1,0 +1,5 @@
+cohort,definition,days,fires,ever_exposed,first_mapped_exposure,first_with_prior_day
+original WUI/BUI cohort,any,25488,3581,3581,1646,1168
+original WUI/BUI cohort,threshold,25488,3581,3474,1567,1156
+all mapped fires,any,131427,34525,5809,2629,1963
+all mapped fires,threshold,131427,34525,5520,2475,1871

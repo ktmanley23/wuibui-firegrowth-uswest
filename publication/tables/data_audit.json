@@ -1,0 +1,27 @@
+{
+  "all_rows": 131427,
+  "all_fires": 34525,
+  "analysis_rows": 25488,
+  "analysis_fires": 3581,
+  "same_day_overlap_fires": 3258,
+  "mixed_treatment_fires": 2852,
+  "treated_rows": 8729,
+  "control_rows": 16759,
+  "entry_days": 2411,
+  "exit_days": 2511,
+  "constant_tot_ar_events": 34525,
+  "growth_cap_km2": 66.945598218699,
+  "threshold_m2": 100,
+  "source_units_assumed": "ft2",
+  "date_min": "2000-10-31",
+  "date_max": "2024-12-31",
+  "missing_bui": 0,
+  "missing_weather": {
+    "temp_max": 5,
+    "temp_min": 5,
+    "wind_max": 5,
+    "gust_max": 5,
+    "precip_sum": 5,
+    "vpd_max": 5
+  }
+}
