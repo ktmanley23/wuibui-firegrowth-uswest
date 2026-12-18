@@ -1,6 +1,6 @@
 # Wildfires Grow Faster through Developed Landscapes
 
-Reproducibility code and analysis-ready data for the manuscript by Manley et al. The statistical analyses compare daily wildfire growth with and without building exposure, using inverse-probability weighting and fire fixed effects, and generalized propensity scores for continuous building exposure. All fitted models use the original study inputs. The observational design does not resolve within-day causal ordering.
+Reproducibility code and analysis-ready data for the manuscript by Manley et al. The statistical analyses compare daily wildfire growth with and without building exposure, using inverse-probability weighting and fire fixed effects, and generalized propensity scores for continuous building exposure. All fitted models use the original study inputs.
 
 ## Reproduce
 
