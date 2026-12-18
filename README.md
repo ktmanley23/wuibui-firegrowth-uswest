@@ -13,15 +13,6 @@ python -m pytest -q tests
 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -u reproduce.py
 ```
 
-If the environment already exists, activate it rather than recreating it. The full run refits the primary analysis (200 fire-cluster bootstrap draws), statistical robustness analyses (500 within-fire permutations), geographic comparisons, alternative propagation outcome, and generated supplementary Tables S1–S8. It re-aggregates the archived MTBS/FEDS match observations. It writes to `results/` (ignored by Git). Run in a fresh checkout; the wrapper will not overwrite an existing nonempty results directory.
-
-To redraw from archived fitted results instead of refitting:
-
-```sh
-python reproduce.py --figures-only
-```
-
-Do not run both modes in the same nonempty results directory. The figures in `publication/figures/` are the frozen release artwork. Figures 1 and 2 use the manuscript's embedded artwork; the supplied portable Python plotter reproduces their descriptive data with a different layout and basemap. Other regenerated plots can vary slightly across platforms and fonts. The table generator provides numerical tables with its own layout/captions, not the typeset supplementary document.
 
 ## Repository structure
 
@@ -38,7 +29,6 @@ Do not run both modes in the same nonempty results directory. The figures in `pu
 | `tests/` | Implementation tests |
 | `publication/` | Frozen final figure PDFs and supporting output CSVs (one copy of each published result set) |
 
-The main analysis uses a building-overlap threshold of 100 m², daily burned area capped at the 99.5th percentile of the full weather-enriched archive, and calendar-day weather history. The dose-response analysis uses positive building exposure up to its pooled 95th percentile. Individual-fire geographic estimates and changes over time are descriptive comparisons; the alternative outcome is derived from the same satellite burn product rather than independent ground truth.
 
 ## Individual steps
 
@@ -52,11 +42,9 @@ python supplement_tables.py
 python -m src.case_study
 ```
 
-Use the full wrapper for the date summary and centralized outputs. The S13 crosswalk is specifically the final S5/T11 delivery, not the superseded S11/T5 analysis. The vector-generation functionality remains developmental; the released analysis uses the archived matched values. The raw-input recreation workflow is documented in the data README. No access to a personal directory is required for refitting from the archived analysis-ready inputs.
-
 ## Scope
 
-The archived input tables are the basis for reproducing the statistical analyses, not a claim that every historical raw-input processing step can be rerun automatically. The original WUI/vegetation/weather/terrain preprocessing requires the original source products and provenance documented in the supplement. See the data README for how to rerun spatial matching with independently obtained source products. Figure S1 is regenerated from the archived matched daily polygons for four descriptive case studies; no basemap or network access is required. The material-stock calculation should be accompanied by the contributor's original analysis data and method before the final release.
+The archived input tables are the basis for reproducing the statistical analyses. The original WUI/vegetation/weather/terrain preprocessing requires the original source products and provenance documented in the supplement. See the data README for how to rerun spatial matching with independently obtained source products. 
 
 ## Licensing
 
