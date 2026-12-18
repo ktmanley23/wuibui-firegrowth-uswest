@@ -1,0 +1,19 @@
+{
+  "title": "Wildfires Grow Faster through Developed Landscapes: Reproducibility code and data",
+  "creators": [
+    {"name": "Manley, Kyle", "affiliation": "University of Colorado Boulder"},
+    {"name": "Chen, Shijuan", "affiliation": "University of Massachusetts Boston"},
+    {"name": "Dee, Laura E.", "affiliation": "University of Colorado Boulder"},
+    {"name": "Hemming-Schroder, Nicole", "affiliation": "University of Colorado Boulder"},
+    {"name": "Iglesias, Virginia", "affiliation": "University of Colorado Boulder"},
+    {"name": "Radeloff, Volker C.", "affiliation": "University of Wisconsin-Madison"},
+    {"name": "Schug, Franz", "affiliation": "University of Wisconsin-Madison"},
+    {"name": "Seto, Karen C.", "affiliation": "Yale University"},
+    {"name": "Balch, Jennifer K.", "affiliation": "University of Colorado Boulder"}
+  ],
+  "description": "Reproducibility code, analysis-ready daily wildfire observations, derived spatial and validation inputs, and supporting figures and estimates for the manuscript Wildfires Grow Faster through Developed Landscapes. The repository documents the statistical analyses of building-associated daily fire growth across the western United States, sensitivity analyses, and alternative FIRED-derived propagation measurements. The MIT license covers the original project software; third-party source data and derived inputs are subject to their applicable source terms described in the repository.",
+  "upload_type": "software",
+  "access_right": "open",
+  "keywords": ["wildfire", "wildland-urban interface", "built-up intensity", "fire growth", "fire progression", "reproducibility"],
+  "language": "eng"
+}
